@@ -1,0 +1,21 @@
+
+@media screen and (min-width: 768px){
+/*CSS para tablets e telas maiores que 768px */
+/* body{
+    background-color: blue;
+    }
+
+#Botoes{
+    display: flex;
+    width: 60%;
+}
+
+ button{
+    width: 10px;
+    height: 50px;
+    background-color: green;
+ } */
+  div#container{
+      background-color: blue;
+    }
+}

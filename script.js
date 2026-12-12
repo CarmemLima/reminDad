@@ -41,9 +41,9 @@
     const clicado = event.target; 
    
     if(botaoSim == clicado){     
-        retorno.innerHTML = 'Nao deveria. ' + 'Aguarde até a próxima refeição!';
+        retorno.innerHTML = `<img class="rounded-lg w-5/5 h-5/5" src="imagens/fotos-notificaçoes/rambo1-naodeveria.jpg" alt="Imagem de notificação">`;
       } else if(botaoNao == clicado){
-        retorno.innerHTML = 'ok, pode comer';
+        retorno.innerHTML =  `<img class="rounded-lg w-5/5 h-5/5"src="imagens/fotos-notificaçoes/chan1-refliberada.jpg" alt="Imagem de notificação" >`;
       }/*  else if(botaoAvançar == clicado){
         retorno.innerHTML = 'até mais';        
       }  */else {
@@ -67,7 +67,7 @@
     const hora = atual.getHours(); 
     const minuto = atual.getMinutes();
     
-     if(hora === 7  ){
+     if(hora === 10  ){
       meuClique.addEventListener('click', clicar); //adiciona o evento de clique aos botões apenas quando o alarme for disparado. o evento escutador deve estar fora da função que irá executar a ação (função clicar).
       TelaInicial.forEach((elemento) => {
         elemento.style.display = 'none';

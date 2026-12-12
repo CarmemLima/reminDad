@@ -4,7 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style-mobilefirst.css">
+    <link rel="stylesheet" href="style-tablets.css">
+    <link rel="stylesheet" href="style-desktop.css">
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> <!--script para ativação do framework Tailwind (estiliza o CSS lendo classes pelo próprio HTML)-->
    
     
@@ -20,39 +22,27 @@
            </div>
     
     
-        <div id="retorno" class="bg-white" >
-            <div class="telainicial w-20 h-20">
-                <img src="imagens/sino.png" alt="icone sino" >
-            </div>
-            <div class="telainicial">
-                <h1 class="font-bold">Lembrete</h1>
-                <h2>Aguardando sua próxima refeição.</h2>
-            </div>
+            <div id="retorno" class="bg-white" >
+                <div class="telainicial ">
+                    <img class="" src="imagens/sino.png" alt="icone sino" >
+                </div>
+                <div class="telainicial">
+                    <h1 class="font-bold">Lembrete</h1>
+                    <h2>Aguardando sua próxima refeição.</h2>
+                </div>
 
-             <div id="alarme" class="w-40 h-30 " style="display: none;" >
-                <img src="imagens/icone talheres.jpg" alt="icone apos alarme" class="">
-                <h1>Hora da refeição.</h1>
-                <h2>Você já comeu?</p>
+                <div id="alarme" class=" " style="display: none;" >
+                    <img src="imagens/icone talheres.jpg" alt="icone apos alarme" class="">
+                    <h1>Hora da refeição.</h1>
+                    <h2>Você já comeu?</h2>
+                </div>
             </div>
-         </div>
-
-           
-            <!-- <div id="toque
-             Alarme">
-                <audio src="sons/
-                digital-alarm-clock-buzzer-458027.mp3" controls/>
-                <button id="pausar">Pause</button>
-            </div>-->
-          
-           
+            
             <div id="Botoes"  >
                 <button onclick="clicar" class="Botao" id="bsim">SIM</button>
                 <button  onclick="clicar" class="Botao" id="bnao">NÃO</button>
                 <!-- <button onclick="clicar" class="Botao" id="bavançar">AVANÇAR</button> -->    
             </div>
-    
-    
-            
     
         </div>
     

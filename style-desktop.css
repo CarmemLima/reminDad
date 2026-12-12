@@ -1,0 +1,8 @@
+
+@media screen and (min-width: 1024px){
+    /* CSS para desktop e telas acima de 1024px */
+    div#container{
+        background-color: yellow;
+    }
+
+}

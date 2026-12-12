@@ -1,0 +1,7 @@
+# Em conjunto com o .env, o .gitignore impede que o Git envie o arquivo .env para o repositório remoto. O .env separa a chave do código-fonte. O objetivo do .gitignore é impedir que arquivos desnecessários ou sensíveis sejam enviados para o repositório remoto, como dependências do Node.js e variáveis de ambiente. Isso ajuda a manter o repositório limpo e seguro. 
+
+node_modules/
+.env
+
+# notas sobre o projeto:
+notas.txt

@@ -42,37 +42,15 @@
   function clicar(){//função de clique é executada apenas quando o alarme for disparado.
 
     const clicado = event.target; 
-   const imgRefLiberada = `<div class="telainicial">
-      <img class="w-auto h-auto" src="imagens/fotos-notificaçoes/chan1-refliberada.jpg" alt="Imagem de notificação">
-      </div>`;
-   const imgRefNaoLiberada = `<div class="telainicial">
-      <img class="w-auto h-auto" src="imagens/fotos-notificaçoes/rambo1-naodeveria.jpg" alt="Imagem de notificação">
-      </div>`;
+   const imgRefLiberada = 
+     ` <img  src="imagens/fotos-notificaçoes/chan1-refliberada.jpg" alt="Imagem de notificação">`;
+   const imgRefNaoLiberada = `<img src="imagens/fotos-notificaçoes/rambo1-naodeveria.jpg" alt="Imagem de notificação">`;
    
     if(botaoSim == clicado){     
         retorno.innerHTML = imgRefNaoLiberada;
       } else if(botaoNao == clicado){
         retorno.innerHTML =  imgRefLiberada;
-      }/*  else if(botaoAvançar == clicado){
-        retorno.innerHTML = 'até mais';        
-      }  */
-        //  else {
-        // retorno.innerHTML = `
-        
-        //   <div id="retorno"  class="bg-white" >
-        //         <div id="saudacao">
-        //             <h1>Boa noite, Antônio</h1>
-        //             <h2 id="data" ></h2>
-        //   </div>
-
-        // <div class="telainicial">
-        //         <img src="imagens/sino.png" alt="icone sino" >
-        //       </div>
-        //       <div class="telainicial">
-        //         <h1 class="font-bold">Lembrete</h1>
-        //         <h2>Aguardando sua próxima refeição.</h2>
-        //      </div>`;
-        // };
+      }
         
       function voltarTelaInicial(){//função que retorna a tela inicial após o tempo definido no setTimeout. Esta função (juntamente com o setTimeout) precisa estar dentro da função clicar() para que funcionem corretamente. Caso estejam fora da função clicar(), a função voltarTelaInicial retornará logo, sem ação do clique, no tempo definido pelo setTimeout.
 
@@ -90,7 +68,7 @@
       }
       setTimeout (() => { 
           
-         //!!ver aqui porque ta retornando sem clicar
+         
           retorno.innerHTML = voltarTelaInicial();
            //exibe a tela inicial (é mais simples utilizar a tag que quer retornar dentro de crases)
          
@@ -106,7 +84,7 @@
     const hora = atual.getHours(); 
     const minuto = atual.getMinutes();
     
-     if(hora === 7  ){
+     if(hora === 13  ){
       meuClique.addEventListener('click', clicar); //adiciona o evento de clique aos botões apenas quando o alarme for disparado. o evento escutador deve estar fora da função que irá executar a ação (função clicar).
       
       TelaInicial.style.display = 'none';

@@ -80,9 +80,9 @@
          return `<div id="saudacao">
               <h1>Boa noite, Antônio</h1>
               <h2 id="data">${data.innerHTML}</h2>
+              <h2 id="relogio">${relogio.innerHTML}</h2>
         </div>
-        <div id="relogio">${relogio.innerHTML}</div>
-          <div class="telainicial">
+             <div class="telainicial">
                 <img src="imagens/sino.png" alt="icone sino" >
                 <h1 class="font-bold">Lembrete</h1>
                 <h2>Aguardando sua próxima refeição.</h2>
@@ -116,9 +116,10 @@
       retorno.innerHTML = `<div id="saudacao">
               <h1>Boa noite, Antônio</h1>
               <h2 id="data">${data.innerHTML}</h2>
-        </div>
-        <div id="relogio">${relogio.innerHTML}</div>
-          <div class="telainicial">
+              <h2 id="relogio">${relogio.innerHTML}</h2>
+        </div>`
+        
+         ` <div class="telainicial"
                 <img src="imagens/sino.png" alt="icone sino" >
                 <h1 class="font-bold">Lembrete</h1>
                 <h2>Aguardando sua próxima refeição.</h2>

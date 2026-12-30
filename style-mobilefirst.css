@@ -47,14 +47,14 @@
 }
 
     
-        #retorno > #saudacao{
+         #saudacao{
          
             text-align: left;
             padding: 10px;
             margin: auto;
             border-radius: 5px;
             width: 60vw;
-            height: 10vh;
+            height: 15vh;
             font-family: Verdana, Geneva, Tahoma, sans-serif;
             font-size: 1em;
             background-color: rgba(240, 248, 255, 0.19);
@@ -64,9 +64,9 @@
             font-size: 1.2em;
             font-weight: 600;
             text-align: left;
-      
-            
+               
         }
+
 
        #retorno > .telainicial{ /*div do sino e frase lembrete*/
             display: block;
@@ -87,20 +87,12 @@
         }
 
         
-       #relogio{ /*div do relogio*/
-            width: 20vw;
-            height: 5vh;
-           
-            padding: 5px;
-            border-radius: 5px;
-            background-color: rgba(189, 189, 147, 0.492);
-            font-family: Verdana, Geneva, Tahoma, sans-serif;
-    
-        }
+      
 
           #retorno > #alarme { /*div da notificação após alarme: 'hora da refeição..'*/
             display: flex;
            padding: 5px;
+           margin: auto;
             align-items: center;
             justify-content: space-around;
             border-radius: 15px;
@@ -138,7 +130,7 @@
 
                 
     #Botoes > .Botao {
-            margin-top: 80px; /*mantem os botoes fixos na parte inferior*/
+         
             width: 20vw;
             height: 5vh;
             border-radius: 5px;

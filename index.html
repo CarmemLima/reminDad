@@ -11,44 +11,42 @@
    
     
 </head>
-<body class="bg-blue-200"><main>
-    
-        <div id="container">
-    
-            <div id="data" >
+<body class="bg-blue-200">
+<main>
+    <div id="container">      
+        <div id="retorno"  >
+            <div id="saudacao">
+                <h1>Boa noite, Antônio</h1>
+                <h2 id="data" ></h2>
             </div>
-    
-           <div id="relogio">
-           </div>
-    
-    
-            <div id="retorno" class="bg-white" >
-                <div class="telainicial ">
-                    <img class="" src="imagens/sino.png" alt="icone sino" >
-                </div>
-                <div class="telainicial">
-                    <h1 class="font-bold">Lembrete</h1>
-                    <h2>Aguardando sua próxima refeição.</h2>
-                </div>
 
-                <div id="alarme" class=" " style="display: none;" >
-                    <img src="imagens/icone talheres.jpg" alt="icone apos alarme" class="">
+            <div id="relogio"></div>
+
+            <div class="telainicial "> <!--alterar class para div no html e js-->
+                <img src="imagens/sino.png" alt="icone sino" >                        
+                <h1 class="font-bold">Lembrete</h1>
+                <h2>Aguardando sua próxima refeição.</h2>
+            </div>
+
+            <div id="alarme" style="display: none;" >
+                <img src="imagens/icone talheres.jpg" alt="icone apos alarme">
+                <div id="alarme2">
                     <h1>Hora da refeição.</h1>
                     <h2>Você já comeu?</h2>
                 </div>
             </div>
-            
+
             <div id="Botoes"  >
                 <button onclick="clicar" class="Botao" id="bsim">SIM</button>
                 <button  onclick="clicar" class="Botao" id="bnao">NÃO</button>
                 <!-- <button onclick="clicar" class="Botao" id="bavançar">AVANÇAR</button> -->    
             </div>
-    
+
         </div>
-    
+    </div>
 </main>
-<script src="script.js"></script>
 </body>
+<script src="script.js"></script>
 
 <footer class="bg-white-200 text-center text-gray ">
     <p>Desenvolvido por Carmem</p>

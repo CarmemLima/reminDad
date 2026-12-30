@@ -1,17 +1,19 @@
 /* CSS Mobile First - para telas de smartphones */
 
+/* Fazendo */
+@media screen and (max-width: 768px){
 *{
     margin: 0;
     padding: 0;
 }
 
-div#container{
+#container{
     margin: auto;
     margin-top: 10vh;
-    border: 1px solid black;
     border-radius: 30px;
     width: 70vw;
     height: 70vh;
+    
     display: flex; 
     flex-wrap: wrap;
     flex-direction: column;   
@@ -19,87 +21,88 @@ div#container{
     align-items: center;
     align-content: center;
     justify-items: center;
-    background-color: green;
+    background-color: rgb(50, 51, 50);
     
 }
-p {
-    font-size: 1em;
-}
 
-div#data{
-    text-align: center;
-    padding: 10px;
-    border: 1px solid black;
-    border-radius: 5px;
-    margin-top: 50px;
-    width: 60vw ; 
-    height: 15vh;
-    background-color: rgb(245, 245, 220);
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    font-size: 1.2em;  
+
+
+
+
+#retorno { /*aparecer mensagem ou imagem de acordo com o tempo de alarme*/
     display: flex;
-    justify-content: center;
-    align-items: center;
-
-}
-
-
-div#relogio{
-    margin-top: 10px;
-    border: 1px solid black;
-    border-radius: 5px;
-    width: 25vw;
-    height: 5vh;
-    background-color: rgb(245, 245, 220);
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-}
-
-div#retorno { /*aparecer mensagem ou imagem de acordo com o tempo de alarme*/
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    justify-content: center;   
    
+
+    background-color: rgb(132, 145, 201);
     flex-wrap: wrap;
-    padding: 10px;
-    width: 50vw;
-    height: 20vh;
-    border: 1px solid black;
+    margin: 30px;
+    width: 65vw;
+    height: 70vh;
+    border: 0px solid black;
     border-radius: 20px;
-    padding: 20px;
     font-size: auto;
     text-align: center;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
-
 }
 
-        #retorno > .telainicial{
-            display: flex;
+    
+        #retorno > #saudacao{
+         
+            text-align: left;
+            padding: 10px;
+            margin: auto;
+            border-radius: 5px;
+            width: 60vw;
+            height: 10vh;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-size: 1em;
+            background-color: rgba(240, 248, 255, 0.19);
+        }
+
+        #saudacao > h1{
+            font-size: 1.2em;
+            font-weight: 600;
+            text-align: left;
+      
+            
+        }
+
+       #retorno > .telainicial{ /*div do sino e frase lembrete*/
+            display: block;
             justify-content: center;
             align-items: center;
+            width: 50vw;
+            height: 30vh;
+            align-content: center;
             justify-items: center;
             flex-wrap: wrap;
-            width: 50%;
-            height: 100%;
-            background-color: antiquewhite;
+            background-color: rgba(243, 239, 241, 0.232);
+            border-radius: 10px;
             font-size: small;
         }
 
-        #retorno > .telainicial > img{
-            width:70%;
+         img{ /*imagem sino */
+            width: 50%; 
         }
 
-        #retorno > .telainicial > 
-
-        #retorno > #alarme {
-            display: flex;
+        
+       #relogio{ /*div do relogio*/
+            width: 20vw;
+            height: 5vh;
+           
             padding: 5px;
-            flex-wrap: wrap;
-            justify-content: center;
-            justify-items: center;
+            border-radius: 5px;
+            background-color: rgba(189, 189, 147, 0.492);
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+    
+        }
+
+          #retorno > #alarme { /*div da notificação após alarme: 'hora da refeição..'*/
+            display: flex;
+           padding: 5px;
+            align-items: center;
+            justify-content: space-around;
             border-radius: 15px;
             width: 60vw;
             height: 15vh;
@@ -107,22 +110,44 @@ div#retorno { /*aparecer mensagem ou imagem de acordo com o tempo de alarme*/
 
         }
                 #retorno > #alarme > img{
-                    width: 80px;
-                    height: 5vh;
+                
+                  
+                    width: 15vw;
+                    height: 10vh;
                     border-radius: 10px;    
                 }
 
-                #retorno > #alarme > h1{
-                    font-weight: 600;
-    
+                #alarme2{
+                    display: flex;
+                    flex-direction: column;
+                    align-items: start;
+                    margin: 5px;
+                }
+
+
+                #alarme > #alarme2 > h1{
+                  
+                    font-weight: 600;    
+                }
+
+                #alarme > #alarme2 > h2{
+                  
+                    font-weight: 300;
+                    text-align: right;
                 }
 
                 
-        .Botao {
-    
+    #Botoes > .Botao {
+            margin-top: 80px; /*mantem os botoes fixos na parte inferior*/
             width: 20vw;
             height: 5vh;
             border-radius: 5px;
             background-color: rgb(212, 212, 142);
             font-size: 1em;
         }
+
+}
+
+p {
+    font-size: 1em;
+}

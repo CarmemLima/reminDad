@@ -2,6 +2,7 @@
 
     const data = document.querySelector('#data') //retorno innerHTML na div data
     const relogio = document.querySelector('#relogio') //retorno innerHTML na div relogio
+    const cumprimento = document.querySelector('#cumprimento')
     const saudaçao = document.querySelector('#saudacao') //retorno innerHTML na div saudacao
     const retorno = document.querySelector('#retorno') //retorno innerHTML na div retorno
     const botaoSim = document.querySelector('#bsim');
@@ -32,10 +33,17 @@
      minute: '2-digit',
      second: '2-digit',
      hour12: false});
+
+     const periodo = ()=>{
+      const horaAtual = atual.getHours();
+        if (horaAtual < 12){return 'Bom dia, '}
+          else if(horaAtual < 18) {return 'Boa tarde, '}
+            else {return 'Boa noite, '};
+     };
     
     data.innerHTML = dataHora; 
     relogio.innerHTML = hora;
-   
+    cumprimento.innerHTML = periodo();  
     }
 
    
@@ -56,7 +64,7 @@
 
         dataCompleta(); //executa a função dataCompleta para atualizar a hora e data na tela inicial
          return `<div id="saudacao">
-              <h1>Boa noite, Antônio</h1>
+              <h1 id="cumprimento">${cumprimento.innerHTML} Antonio</h1>
               <h2 id="data">${data.innerHTML}</h2>
               <h2 id="relogio">${relogio.innerHTML}</h2>
         </div>
@@ -84,7 +92,7 @@
     const hora = atual.getHours(); 
     const minuto = atual.getMinutes();
     
-     if(hora === 13  ){
+     if(hora === 20  ){
       meuClique.addEventListener('click', clicar); //adiciona o evento de clique aos botões apenas quando o alarme for disparado. o evento escutador deve estar fora da função que irá executar a ação (função clicar).
       
       TelaInicial.style.display = 'none';
@@ -92,7 +100,7 @@
       RetornoAlarme.style.display = ''; //a div alarme está oculta no HTML. para exibir é necessario colocar o display em branco no disparo do alarme.  se colocar block, irá sobreescrever o css que está como flex.
     }  else{
       retorno.innerHTML = `<div id="saudacao">
-              <h1>Boa noite, Antônio</h1>
+              <h1 id="cumprimento">${cumprimento.innerHTML}Antonio</h1>
               <h2 id="data">${data.innerHTML}</h2>
               <h2 id="relogio">${relogio.innerHTML}</h2>
         </div>`
